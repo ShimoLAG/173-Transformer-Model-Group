@@ -119,7 +119,7 @@ try:
     genai.configure(api_key=api_key)
     
    
-    llm_model = genai.GenerativeModel('models/gemini-2.5-pro')
+    llm_model = genai.GenerativeModel('models/gemini-2.5-flash')
     print("Gemini API configured successfully.")
 
 except Exception as e:
@@ -280,4 +280,5 @@ try:
     plt.show()
 
 except Exception as e:
+
     print(f"An error occurred while calling the Gemini API: {e}")
